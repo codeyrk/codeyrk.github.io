@@ -153,6 +153,22 @@
             .experience-card { padding-left:1rem; }
             .company-header { flex-direction:column; }
         }
+
+        /* ── OPEN SOURCE ── */
+        .opensource-bg { background:white; }
+        .proj-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:1.5rem; }
+        .proj-card { background:var(--light); border-top:3px solid var(--accent); border-radius:2px; padding:1.8rem; transition:all .3s ease; }
+        .proj-card:hover { transform:translateY(-4px); box-shadow:0 12px 32px rgba(0,0,0,.1); }
+        .proj-card h3 { font-family:'Playfair Display',serif; font-size:1.15rem; color:var(--navy); margin-bottom:.3rem; }
+        .proj-link { font-size:.8rem; color:var(--accent); text-decoration:none; font-weight:500; word-break:break-all; }
+        .proj-card p { font-size:.9rem; color:var(--slate); margin-top:.7rem; line-height:1.7; }
+        /* ── RECOMMENDATIONS ── */
+        .recs-bg { background:var(--light); }
+        .rec-grid { display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; }
+        .rec-card { background:white; border-left:4px solid var(--gold); border-radius:2px; padding:1.6rem 1.8rem; box-shadow:0 1px 4px rgba(0,0,0,.06); }
+        .rec-quote { font-size:.98rem; color:var(--slate); font-style:italic; line-height:1.7; }
+        .rec-attrib { display:block; margin-top:1rem; font-weight:600; color:var(--navy); font-size:.88rem; font-style:normal; }
+        @media (max-width:768px){ .rec-grid { grid-template-columns:1fr; } }
     </style>
 </head>
 <body>
@@ -188,8 +204,8 @@
         <div class="reveal"><div class="stat-number">30+</div><div class="stat-label">Engineers Led</div></div>
         <div class="reveal"><div class="stat-number">40+</div><div class="stat-label">Data Sources Integrated</div></div>
         <div class="reveal"><div class="stat-number">1B+</div><div class="stat-label">Daily Transactions</div></div>
-        <div class="reveal"><div class="stat-number">$300M+</div><div class="stat-label">Contracts Negotiated</div></div>
-        <div class="reveal"><div class="stat-number">75</div><div class="stat-label">Countries Served</div></div>
+        <div class="reveal"><div class="stat-number">25</div><div class="stat-label">Int'l Team Built</div></div>
+        <div class="reveal"><div class="stat-number">70+</div><div class="stat-label">Countries Reached</div></div>
     </div>
 </div>
 
@@ -218,7 +234,7 @@
 <div id="experience">
     <div class="section-wrap">
         <h2 class="section-title reveal">Experience</h2>
-        <p class="section-intro reveal">Building high-velocity teams and integration-heavy platforms across adtech, intelligence, and enterprise domains.</p>
+        <p class="section-intro reveal">Building high-velocity teams and integration-heavy platforms across adtech, data platforms, and enterprise domains.</p>
 
         <div class="experience-grid">
 
@@ -233,7 +249,7 @@
                 <ul class="achievements">
                     <li>Led 30+ engineers through Engineering Leads across Adserver (C++), Adbooking (PHP→Java) and Mobile SDK teams on a real-time platform serving <strong>1B+ daily transactions at 12K+ req/sec</strong></li>
                     <li>Restructured teams around value streams using Team Topologies, reducing deployment cycles from 2+ weeks to under 5 days</li>
-                    <li>Reduced infrastructure costs 35% through cloud-native modernisation (bare metal → Kubernetes/AWS)</li>
+                    <li>Built the business case and 5-phase plan for cloud-native modernisation (bare metal → Kubernetes), projecting ~35% lower infrastructure cost over five years</li>
                     <li>Built company's first AI adoption programme — evaluated and rolled out GitHub Copilot, established internal champion group, built MCP server integrating Claude into developer workflows, engaged Anthropic as formal partner</li>
                     <li>Enabled platform self-service, accelerating product team velocity across the organisation</li>
                     <li>On-call and incident response manager for the production platform</li>
@@ -249,27 +265,27 @@
                     <div class="period">OCT 2022 – DEC 2023</div>
                 </div>
                 <ul class="achievements">
-                    <li>Led the engineering team behind the customer chat platform (built in Go) in the Communications/Logistics tribe, handling 50K+ daily interactions across 75 countries</li>
+                    <li>Led the engineering team behind the customer chat platform (built in Go) in the Communications/Logistics tribe, handling 50K+ daily interactions across 70+ countries</li>
                     <li>Integrated ChatGPT to automate customer responses, reducing customer contact rate 25% and cutting cost per order</li>
                     <li>Validated changes in local deployment, then used feature flags and canary releases so product owners could roll out country by country without engineers</li>
-                    <li>Established data-driven engineering culture, measurably improving customer satisfaction across 75 countries</li>
+                    <li>Established data-driven engineering culture, measurably improving customer satisfaction across 70+ countries</li>
                 </ul>
             </div>
 
             <div class="experience-card reveal">
                 <div class="company-header">
                     <div>
-                        <div class="role">Principal Architect · Acting CRO</div>
+                        <div class="role">Lead Engineer / Platform Owner · Acting Research Lead (interim)</div>
                         <div class="company">Technology Innovation Institute · Abu Dhabi</div>
                     </div>
                     <div class="period">OCT 2020 – JUL 2022</div>
                 </div>
                 <ul class="achievements">
-                    <li>Led 25-member organization as Acting CRO across cybersecurity research programs</li>
-                    <li>Managed multiple Engineering Managers across 4 concurrent projects; drove 80% efficiency gain via Agile</li>
-                    <li>Secured $1M, 3-year Kubernetes platform contract through hands-on evaluation of Rancher, OpenShift, and Tanzu</li>
-                    <li>Key contributor to $5M supercomputer acquisition (GPU/CPU & Storage) — led evaluation and procurement phase</li>
-                    <li>Delivered automated fuzzing platform (AVF) with 50+ C/C++ targets from zero to production, running corpus collection as an Argo Workflows DAG on Kubernetes</li>
+                    <li>Built the engineering platform for the cybersecurity research centre from scratch; grew the team from 2 to ~15 and owned all infrastructure</li>
+                    <li>Drove the move to streamlined agile ways of working as the team and expectations grew</li>
+                    <li>Selected and procured the Kubernetes platform (Rancher) after hands-on evaluation of Rancher, OpenShift and Tanzu; sole GitLab and AWS administrator for the centre</li>
+                    <li>Led the technical evaluation of a ~$5M NVIDIA HPC for in-house large-language-model training (MLOps/DevOps)</li>
+                    <li>Built an automated vulnerability-discovery platform (coverage-guided fuzzing) across real-world open-source targets from scratch — Go services orchestrated with Argo Workflows on Kubernetes, with Kafka, MinIO/S3 and Prometheus</li>
                     <li>Partnered with LightOn (France) to build an Arabic language model, from data collection to model</li>
                     <li>Established 4+ new research partnerships, advancing state-of-the-art cybersecurity research</li>
                 </ul>
@@ -284,13 +300,12 @@
                     <div class="period">JUN 2016 – OCT 2020</div>
                 </div>
                 <ul class="achievements">
-                    <li>Negotiated vendor contracts worth ~$300M for national-scale intelligence systems</li>
-                    <li>Architected unified data lake integrating 40+ external data sources, reducing operator time by 80%</li>
-                    <li>Led business development and delivery for 3 national intelligence platforms across 3 countries, each worth up to $100M; pitched and delivered proofs of concept in 5 countries</li>
+                    <li>Headhunted to Abu Dhabi to help build national-scale data-integration and analytics platforms, on a team drawn from MicroStrategy and Palantir</li>
+                    <li>Became head of data: designed the canonical model unifying 40+ heterogeneous external sources, and replaced a failing store-then-query pipeline with a real-time streaming engine built in Go — still in production years later</li>
+                    <li>As technical head for the international business, built and mentored a 25-person team and delivered proofs of concept across five countries, partnering with the business head in pre-sales</li>
                     <li>Built across Azure, Huawei Cloud and AWS</li>
                     <li>Scaled team from 2 to 15+ engineers; hired, trained and led through full product delivery cycle</li>
-                    <li>Coordinated COVID-19 contact tracing product — contributed to UAE being recognized as world's safest country during the pandemic</li>
-                    <li>Accelerated client base 3x through pre-sales demos and tailored product roadmaps per client</li>
+                    <li>Expanded the client base through pre-sales demos and tailored product roadmaps per client</li>
                 </ul>
             </div>
 
@@ -300,7 +315,7 @@
         <div class="earlier-career reveal">
             <h3>Earlier Career (2005 – 2016)</h3>
             <p>
-                ClearTrail Technologies · Impetus Technologies · Seclore, India. Over 11 years I progressed from software engineer to technical lead across C++ backend distributed systems. At ClearTrail I worked on Maven, the C++ engine reconstructing wire data from packet captures for a national-scale deployment, stabilised it on very large captures (~256 GB each), and built a crash-to-source-line tool that other engineers adopted. I also spent about 1.5 years on a C++ HTML/DOM data-extraction engine for Impetus Technologies' Comscore client team. This period built the foundations in high-performance systems engineering that underpin my leadership today.
+                ClearTrail Technologies · Impetus Technologies · Seclore, India. Over 11 years I progressed from software engineer to technical lead in C++ systems and high-performance network-data processing. At ClearTrail I reverse-engineered undocumented binary protocols from raw network captures, worked on a large-scale data-reconstruction engine and stabilised it under heavy load, and built a crash-to-source-line diagnostic tool that other engineers across the company adopted. I spent about 1.5 years on a C++ HTML/DOM data-extraction engine for Impetus Technologies' Comscore client team, and later, at Seclore, architected an Outlook information-rights-management product that encrypted email content with per-recipient, revocable permissions. This period built the foundations in high-performance systems engineering that underpin my leadership today.
             </p>
         </div>
     </div>
@@ -458,6 +473,57 @@
     </div>
 </div>
 
+<!-- ── OPEN SOURCE ── -->
+<div class="opensource-bg" id="opensource">
+    <div class="section-wrap">
+        <h2 class="section-title reveal">Open Source</h2>
+        <p class="section-intro reveal">Public work on GitHub — <a href="https://github.com/codeyrk" target="_blank" style="color:var(--accent);text-decoration:none;font-weight:500;">github.com/codeyrk</a>.</p>
+        <div class="proj-grid">
+            <div class="proj-card reveal">
+                <h3>mcp-codebase-server</h3>
+                <a class="proj-link" href="https://github.com/codeyrk/mcp-codebase-server" target="_blank">github.com/codeyrk/mcp-codebase-server</a>
+                <p>Security-first MCP server giving AI assistants deep, structured awareness of a proprietary C++ monorepo — with zero source-code egress (the AI receives only structured metadata). Layered secret-scrubbing, output validation, identity and audit logging.</p>
+            </div>
+            <div class="proj-card reveal">
+                <h3>pcapstream</h3>
+                <a class="proj-link" href="https://github.com/codeyrk/pcapstream" target="_blank">github.com/codeyrk/pcapstream</a>
+                <p>A PCAP → Elasticsearch network-traffic analysis toolkit, written in Go.</p>
+            </div>
+            <div class="proj-card reveal">
+                <h3>avroql</h3>
+                <a class="proj-link" href="https://github.com/codeyrk/avroql" target="_blank">github.com/codeyrk/avroql</a>
+                <p>Run SQL queries directly over Avro data files via a MySQL-compatible server, in Go.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ── RECOMMENDATIONS ── -->
+<div class="recs-bg" id="recommendations">
+    <div class="section-wrap">
+        <h2 class="section-title reveal">Recommendations</h2>
+        <p class="section-intro reveal">From the leaders, managers and engineers I have worked with.</p>
+        <div class="rec-grid">
+            <div class="rec-card reveal">
+                <p class="rec-quote">"He bridges the gap between the curious geek who digs deep into emerging technology and the grounded team builder who makes sure that knowledge reaches everyone who needs it."</p>
+                <span class="rec-attrib">— Thomas Peruzzi, former CEO, Virtual Minds</span>
+            </div>
+            <div class="rec-card reveal">
+                <p class="rec-quote">"A great leader and an incredibly capable technologist — I would have no reservation in recommending him for a technology management role."</p>
+                <span class="rec-attrib">— Andrew Jackson, PhD, Chief AI Officer, B Capital (ex-Palantir)</span>
+            </div>
+            <div class="rec-card reveal">
+                <p class="rec-quote">"Yogesh transformed our team dynamics in a drastically positive way in a very short time."</p>
+                <span class="rec-attrib">— Vladislav Shpilevoy, Senior Engineer, Virtual Minds</span>
+            </div>
+            <div class="rec-card reveal">
+                <p class="rec-quote">"He combines strong technical judgment with real leadership — leading platform modernisation that brought real efficiency gains and reduced risk."</p>
+                <span class="rec-attrib">— Branislava Papic, Technology Executive, Virtual Minds</span>
+            </div>
+        </div>
+    </div>
+</div>
+
 <!-- ── CONTACT ── -->
 <div class="contact-bg" id="contact">
     <div class="section-wrap">
@@ -478,9 +544,9 @@
                 <svg class="icon" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
                 +49 176 3652 4044
             </a>
-            <a href="https://codeyrk.github.io" target="_blank" class="contact-link">
+            <a href="https://github.com/codeyrk" target="_blank" class="contact-link">
                 <svg class="icon" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-                Portfolio
+                GitHub
             </a>
         </div>
     </div>
